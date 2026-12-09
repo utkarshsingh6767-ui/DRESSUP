@@ -1,0 +1,191 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--dressup-bg);
+  color: var(--dressup-ink);
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.font-editorial {
+  font-family: 'Playfair Display', Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+.dressup-card {
+  background: var(--dressup-surface);
+  border-radius: 24px;
+  box-shadow: var(--dressup-shadow);
+  border: 1px solid var(--dressup-border);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.dressup-card:hover {
+  box-shadow: 0 18px 42px -18px rgba(59, 25, 42, 0.18);
+}
+
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.94rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.16s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.pill-btn:active {
+  transform: scale(0.98);
+}
+
+.pill-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.pill-btn-primary {
+  background: var(--dressup-pink);
+  color: #ffffff;
+  box-shadow: 0 10px 24px -10px rgba(236, 59, 120, 0.55);
+}
+
+.pill-btn-primary:hover:not(:disabled) {
+  background: var(--dressup-pink-dark);
+  transform: translateY(-1px);
+}
+
+.pill-btn-soft {
+  background: var(--dressup-pink-soft);
+  color: var(--dressup-pink-dark);
+}
+
+.pill-btn-soft:hover:not(:disabled) {
+  background: #ffd1e2;
+}
+
+.pill-btn-outline {
+  background: #ffffff;
+  color: var(--dressup-ink);
+  border: 1px solid var(--dressup-border);
+}
+
+.pill-btn-outline:hover:not(:disabled) {
+  background: var(--dressup-cream);
+}
+
+.dressup-input,
+.dressup-select,
+.dressup-textarea {
+  width: 100%;
+  background: #ffffff;
+  border: 1.5px solid rgba(31, 25, 33, 0.12);
+  border-radius: 16px;
+  padding: 12px 16px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  color: var(--dressup-ink);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+  outline: none;
+}
+
+.dressup-input:focus,
+.dressup-select:focus,
+.dressup-textarea:focus {
+  border-color: var(--dressup-pink);
+  box-shadow: 0 0 0 4px rgba(236, 59, 120, 0.12);
+}
+
+.field-label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--dressup-muted);
+  margin-bottom: 6px;
+  letter-spacing: 0.02em;
+}
+
+.tag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--dressup-cream);
+  color: var(--dressup-ink);
+}
+
+.tag-chip.pink {
+  background: var(--dressup-pink-soft);
+  color: var(--dressup-pink-dark);
+}
+
+.tag-chip.lavender {
+  background: var(--dressup-lavender-soft);
+  color: #5b3fb3;
+}
+
+.tag-chip.peach {
+  background: var(--dressup-peach-soft);
+  color: #a44a27;
+}
+
+.tag-chip.yellow {
+  background: var(--dressup-yellow-soft);
+  color: #826200;
+}
+
+.notice-banner {
+  border-radius: 18px;
+  padding: 14px 18px;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.notice-banner.info {
+  background: var(--dressup-lavender-soft);
+  color: #422b83;
+}
+
+.notice-banner.warning {
+  background: var(--dressup-yellow-soft);
+  color: #6b5100;
+}
+
+.notice-banner.error {
+  background: #ffe6eb;
+  color: #9e123c;
+}
+
+.notice-banner.success {
+  background: #e9f9f0;
+  color: #14633a;
+}
+
+.checker-bg {
+  background-color: #faf7f4;
+  background-image:
+    linear-gradient(45deg, rgba(31, 25, 33, 0.03) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(31, 25, 33, 0.03) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(31, 25, 33, 0.03) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(31, 25, 33, 0.03) 75%);
+  background-size: 18px 18px;
+  background-position: 0 0, 0 9px, 9px -9px, -9px 0;
+}

@@ -1,0 +1,238 @@
+.auth-split {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.08fr 1fr;
+  background: var(--dressup-bg);
+}
+
+.editorial-panel {
+  background: linear-gradient(155deg, #ffe5ef 0%, #fff1ea 48%, #f3eeff 100%);
+  padding: 48px 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.editorial-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.brand-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background: var(--dressup-pink);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
+}
+
+.editorial-hero {
+  max-width: 520px;
+  margin: 40px 0;
+}
+
+.season-kicker {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--dressup-pink-dark);
+  background: rgba(255, 255, 255, 0.75);
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 18px;
+}
+
+.editorial-hero h1 {
+  font-size: clamp(2.2rem, 3.6vw, 3.35rem);
+  line-height: 1.1;
+  margin: 0 0 18px;
+  color: var(--dressup-ink);
+}
+
+.editorial-hero p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--dressup-muted);
+  margin: 0;
+}
+
+.moodboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.mood-card {
+  padding: 18px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 12px 24px -16px rgba(59, 25, 42, 0.2);
+}
+
+.mood-card.blush {
+  border-top: 4px solid var(--dressup-pink);
+}
+
+.mood-card.lavender {
+  border-top: 4px solid #9672f2;
+}
+
+.mood-card.yellow {
+  border-top: 4px solid #f2c44e;
+}
+
+.mood-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--dressup-muted);
+  margin-bottom: 6px;
+}
+
+.mood-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--dressup-ink);
+  line-height: 1.3;
+}
+
+.form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 24px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 36px 34px;
+}
+
+.mode-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--dressup-cream);
+  padding: 5px;
+  border-radius: 999px;
+  margin-bottom: 24px;
+}
+
+.mode-switch button {
+  border: none;
+  background: transparent;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--dressup-muted);
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.mode-switch button.active {
+  background: #ffffff;
+  color: var(--dressup-pink-dark);
+  box-shadow: 0 6px 14px -8px rgba(31, 25, 33, 0.25);
+}
+
+.auth-card h2 {
+  font-size: 1.85rem;
+  margin: 0 0 6px;
+}
+
+.subtitle {
+  margin: 0 0 22px;
+  color: var(--dressup-muted);
+  font-size: 0.94rem;
+}
+
+.notice-banner {
+  margin-bottom: 16px;
+}
+
+.field-group {
+  margin-bottom: 16px;
+}
+
+.password-wrap {
+  position: relative;
+}
+
+.password-wrap .dressup-input {
+  padding-right: 46px;
+}
+
+.eye-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: var(--dressup-muted);
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.field-error {
+  margin-top: 5px;
+  font-size: 0.78rem;
+  color: #c1174d;
+  font-weight: 500;
+}
+
+.submit-btn,
+.google-btn {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0 14px;
+  color: var(--dressup-muted);
+  font-size: 0.82rem;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--dressup-border);
+}
+
+@media (max-width: 960px) {
+  .auth-split {
+    grid-template-columns: 1fr;
+  }
+
+  .editorial-panel {
+    padding: 28px 22px;
+  }
+
+  .moodboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-card {
+    padding: 26px 22px;
+  }
+}
